@@ -39,30 +39,25 @@ I am an online MSc Artificial Intelligence student at UWE Bristol, applying AI, 
 - 🤖 Machine learning and AI applications
 - 🧠 Knowledge-based systems
 - 📊 Data science and analytics projects
-- 📈 Learning R and ggplot2 through Posit Cloud
+- 📈 Learning R and the Posit ecosystem
 - 🌍 Open-source contributions
 
 ---
 
 ## 📂 Featured Projects
 
-### 🎓 UWE MSc AI Community Platform
-A platform for the UWE MSc AI online community.
-**Stack:** PostgreSQL · FastAPI · SQLAlchemy · Next.js · Docker · OpenAI
-🔗 [Repository](https://github.com/Bilalabdulkadir/REPLACE-WITH-REPO-NAME)
-
 ### 🌱 Green Digital Ethiopia
 A Green ICT and sustainable digital transformation initiative for Ethiopia.
 🔗 [Live site](https://green-digital-ethiopia.netlify.app/)
 
-### 📘 ggplot2 Book (learning fork)
-My learning and development fork of Hadley Wickham's *ggplot2: Elegant Graphics for Data Analysis*, built with R, Quarto and GitHub Actions.
-🔗 [Repository](https://github.com/Bilalabdulkadir/ggplot2-book)
+### 🎓 UWE MSc AI Community Platform *(in development)*
+A platform for the UWE MSc AI online community.
+**Stack:** PostgreSQL · FastAPI · SQLAlchemy · Next.js · Docker · OpenAI
 
-### 🤝 Open-Source Contributions
-- [GitHub Skills: Introduction to GitHub](https://github.com/B2-muhammed/skills-introduction-to-github)
-- [git-po](https://github.com/B2-muhammed/git-po)
-- [git-po-helper](https://github.com/B2-muhammed/git-po-helper)
+### 🤝 GitHub Learning & Open Source
+- ✅ [GitHub Skills: Introduction to GitHub](https://github.com/B2-muhammed/skills-introduction-to-github) (completed)
+- [git-po-helper](https://github.com/B2-muhammed/git-po-helper): fork of `git-l10n/git-po-helper`; opened my first pull request upstream
+- [git-po](https://github.com/B2-muhammed/git-po): fork of `git-l10n/git-po`
 
 ---
 
@@ -80,8 +75,8 @@ My learning and development fork of Hadley Wickham's *ggplot2: Elegant Graphics 
 ## 📈 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Bilalabdulkadir&show_icons=true&theme=github_dark" alt="GitHub stats" height="160">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Bilalabdulkadir&layout=compact&theme=github_dark" alt="Top languages" height="160">
+  <img src="https://github-readme-stats.vercel.app/api?username=B2-muhammed&show_icons=true&theme=github_dark" alt="GitHub stats" height="160">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=B2-muhammed&layout=compact&theme=github_dark" alt="Top languages" height="160">
 </p>
 
 ---
@@ -98,8 +93,11 @@ My learning and development fork of Hadley Wickham's *ggplot2: Elegant Graphics 
 ## 📫 Connect With Me
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Bilal%20Muhammed-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/bilalabdulkadir)
-[![GitHub](https://img.shields.io/badge/GitHub-Bilalabdulkadir-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Bilalabdulkadir)
+[![GitHub](https://img.shields.io/badge/GitHub-B2--muhammed-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/B2-muhammed)
 [![ORCID](https://img.shields.io/badge/ORCID-Profile-A6CE39?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org/0009-0007-8605-6281)
+[![Bluesky](https://img.shields.io/badge/Bluesky-@bilalabdulkadir-0285FF?style=for-the-badge&logo=bluesky&logoColor=white)](https://bsky.app/profile/bilalabdulkadir.bsky.social)
+[![X](https://img.shields.io/badge/X-@imrbil27-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/imrbil27)
+[![Wikipedia](https://img.shields.io/badge/Wikipedia-Bilal2.Muhammed-000000?style=for-the-badge&logo=wikipedia&logoColor=white)](https://en.wikipedia.org/wiki/User:Bilal2.Muhammed)
 
 📧 Bilal2.muhammed@live.uwe.ac.uk
 
