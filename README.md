@@ -1,82 +1,90 @@
-<h1 align="center">Hi, I'm Bilal Abdulkadir Muhammed 👋</h1>
+# Hi, I'm Bilal Abdulkadir Muhammed 👋
 
-<p align="center">
-  🎓 MSc Artificial Intelligence student at the University of the West of England (UWE Bristol)<br>
-  🌍 Based in Ethiopia | Building practical AI solutions and contributing to open source
-</p>
+🎓 **MSc Artificial Intelligence student at the University of the West of England (UWE Bristol)**  
+🌍 **Based in Ethiopia** · Building practical AI solutions and contributing to open source
 
-<p align="center">
-  <a href="https://linkedin.com/in/bilalabdulkadir"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://orcid.org/0009-0007-8605-6281"><img src="https://img.shields.io/badge/ORCID-0009--0007--8605--6281-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" alt="ORCID"></a>
-</p>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bilalabdulkadir/) [![ORCID](https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org/0009-0007-8605-6281) [![Website](https://img.shields.io/badge/Website-111827?style=for-the-badge&logo=google-chrome&logoColor=white)](https://bilalabdulkadirmuhammed.link)
 
 ---
 
 ## 🚀 About Me
 
-I am an online MSc Artificial Intelligence student at UWE Bristol, applying AI, machine learning and data-driven methods to real-world problems. Alongside my studies, I work in IT service support and data analysis, and I am keen to connect with the UWE MSc AI community and the wider open-source community.
+I am an online MSc Artificial Intelligence student at UWE Bristol, exploring how artificial intelligence, machine learning, and data-driven methods can address real-world challenges.
 
-**Interests:** AI & Machine Learning · Knowledge-Based and Hybrid Systems · Data Science & Analytics · Open Source · R, Python and the Posit ecosystem
+I combine my academic studies with professional experience in IT service support and data analysis. Through GitHub, I document my learning journey, develop practical projects, collaborate with the developer community, and contribute to open source.
+
+**Interests:** Artificial Intelligence & Machine Learning · Knowledge-Based and Hybrid Systems · Data Science & Analytics · Open Source · Python · R · SQL · Posit Ecosystem
 
 ---
 
 ## 🛠️ Technologies & Tools
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![RStudio](https://img.shields.io/badge/RStudio-75AADB?style=for-the-badge&logo=rstudio&logoColor=white)
-![Posit](https://img.shields.io/badge/Posit-447099?style=for-the-badge)
+**Programming:** Python · R · SQL
+
+**Data & Analytics:** Machine Learning · Power BI · RStudio · Posit
+
+**Development & Collaboration:** Git · GitHub · GitHub Codespaces · Docker
 
 ---
 
 ## 🎯 Current Focus
 
-- 📚 MSc Artificial Intelligence coursework
-- 🤖 Machine learning and AI applications
-- 🧠 Knowledge-based systems
+- 📚 MSc Artificial Intelligence coursework at UWE Bristol
+- 🤖 Machine learning and practical AI applications
+- 🧠 Knowledge-based and hybrid systems
 - 📊 Data science and analytics projects
-- 📈 Learning R and the Posit ecosystem
-- 🌍 Open-source contributions
+- 📈 Developing Python, R, SQL, and Posit ecosystem skills
+- 🌍 Open-source collaboration and contributions
 
 ---
 
 ## 📂 Featured Projects
 
 ### 🌱 Green Digital Ethiopia
-A Green ICT and sustainable digital transformation initiative for Ethiopia.
-🔗 [Live site](https://green-digital-ethiopia.netlify.app/)
 
-### 🎓 UWE MSc AI Community Platform *(in development)*
-A platform for the UWE MSc AI online community.
-**Stack:** PostgreSQL · FastAPI · SQLAlchemy · Next.js · Docker · OpenAI
+An independent research initiative exploring Green ICT, sustainable digital infrastructure, clean energy, green data centres, and sustainable digital transformation in Ethiopia.
 
-### 🤝 GitHub Learning & Open Source
-- ✅ [GitHub Skills: Introduction to GitHub](https://github.com/B2-muhammed/skills-introduction-to-github) (completed)
-- [git-po-helper](https://github.com/B2-muhammed/git-po-helper): fork of `git-l10n/git-po-helper`; opened my first pull request upstream
-- [git-po](https://github.com/B2-muhammed/git-po): fork of `git-l10n/git-po`
+[![Live Website](https://img.shields.io/badge/Visit_Website-22C55E?style=for-the-badge&logo=google-chrome&logoColor=white)](https://green-digital-ethiopia.netlify.app/) [![GitHub Repository](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/B2-muhammed/green-digital-ethiopia)
+
+### 🎓 UWE MSc AI Community Platform
+
+A community platform currently in development, exploring digital collaboration and learning support for online MSc Artificial Intelligence students at UWE Bristol.
+
+**Technology Stack:** Next.js · FastAPI · PostgreSQL · SQLAlchemy · Docker
+
+> Independent development project; not an official UWE Bristol platform.
 
 ---
 
-## 🏅 Certifications
+## 🤝 GitHub Learning & Open Source
 
-- OPSWAT: Cybersecurity Fundamentals Associate (2026)
-- OPSWAT: Introduction to Critical Infrastructure Protection (2026)
-- Udacity: AWS AI Practitioner Challenge (2026)
-- Microsoft Learn: Discover data analysis; Get started with Copilot in Power BI; Get started with Microsoft data analytics (2026)
-- Posit Academy: Introduction to Shiny; What is Posit Workbench? (2026)
-- Excelerate: Data Analyst Associate Internship (2026)
+- ✅ Completed **GitHub Skills: Introduction to GitHub**
+- 🔧 [git-po-helper](https://github.com/B2-muhammed/git-po-helper) — fork of `git-l10n/git-po-helper`; opened my first pull request upstream
+- 🔧 [git-po](https://github.com/B2-muhammed/git-po) — fork of `git-l10n/git-po`
+
+I am continuously developing my understanding of Git workflows, version control, collaboration, and open-source contribution practices.
+
+---
+
+## 🏅 Certifications & Professional Development
+
+- OPSWAT — Cybersecurity Fundamentals Associate (2026)
+- OPSWAT — Introduction to Critical Infrastructure Protection (2026)
+- Udacity — AWS AI Practitioner Challenge (2026)
+- Microsoft Learn — Discover Data Analysis (2026)
+- Microsoft Learn — Get Started with Copilot in Power BI (2026)
+- Microsoft Learn — Get Started with Microsoft Data Analytics (2026)
+- Posit Academy — Introduction to Shiny (2026)
+- Posit Academy — What is Posit Workbench? (2026)
+- Excelerate — Data Analyst Associate Internship (2026)
 
 ---
 
 ## 📈 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=B2-muhammed&show_icons=true&theme=github_dark" alt="GitHub stats" height="160">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=B2-muhammed&layout=compact&theme=github_dark" alt="Top languages" height="160">
+  <img src="https://github-readme-stats.vercel.app/api?username=B2-muhammed&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub statistics" height="160">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=B2-muhammed&layout=compact&theme=github_dark&hide_border=true" alt="Top programming languages" height="160">
 </p>
 
 ---
@@ -85,20 +93,24 @@ A platform for the UWE MSc AI online community.
 
 - Contribute consistently to open-source projects
 - Publish AI and data science portfolio projects
-- Expand my research experience
+- Expand my academic and independent research experience
+- Strengthen Python, R, SQL, and machine learning skills
 - Collaborate with developers and researchers worldwide
 
 ---
 
 ## 📫 Connect With Me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Bilal%20Muhammed-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/bilalabdulkadir)
-[![GitHub](https://img.shields.io/badge/GitHub-B2--muhammed-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/B2-muhammed)
-[![ORCID](https://img.shields.io/badge/ORCID-Profile-A6CE39?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org/0009-0007-8605-6281)
-[![Bluesky](https://img.shields.io/badge/Bluesky-@bilalabdulkadir-0285FF?style=for-the-badge&logo=bluesky&logoColor=white)](https://bsky.app/profile/bilalabdulkadir.bsky.social)
-[![X](https://img.shields.io/badge/X-@imrbil27-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/imrbil27)
-[![Wikipedia](https://img.shields.io/badge/Wikipedia-Bilal2.Muhammed-000000?style=for-the-badge&logo=wikipedia&logoColor=white)](https://en.wikipedia.org/wiki/User:Bilal2.Muhammed)
+- 💼 [LinkedIn](https://www.linkedin.com/in/bilalabdulkadir/)
+- 💻 [GitHub](https://github.com/B2-muhammed)
+- 🔬 [ORCID](https://orcid.org/0009-0007-8605-6281)
+- 🌐 [Professional Website](https://bilalabdulkadirmuhammed.link)
+- 📧 [Bilal2.muhammed@live.uwe.ac.uk](mailto:Bilal2.muhammed@live.uwe.ac.uk)
 
-📧 Bilal2.muhammed@live.uwe.ac.uk
+---
 
-⭐ Thanks for visiting. Feel free to explore my repositories and connect with me.
+<p align="center">
+  ⭐ Thanks for visiting my profile!
+  <br>
+  Feel free to explore my repositories and connect with me.
+</p>
