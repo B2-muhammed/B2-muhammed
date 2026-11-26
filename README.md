@@ -9,7 +9,7 @@
 
 ## 🚀 About Me
 
-I am an online MSc Artificial Intelligence student at UWE Bristol, exploring how artificial intelligence, machine learning, and data-driven methods can address real-world challenges.
+I am a part-time MSc Artificial Intelligence student at UWE Bristol, registered for the 2026/27 academic year. I am exploring how artificial intelligence, machine learning, and data-driven methods can address real-world challenges.
 
 I combine my academic studies with professional experience in IT service support and data analysis. Through GitHub, I document my learning journey, develop practical projects, collaborate with the developer community, and contribute to open source.
 
@@ -27,9 +27,10 @@ I combine my academic studies with professional experience in IT service support
 
 ---
 
-## 🎯 Current Focus
+## 🎯 Academic & Professional Focus
 
-- 📚 MSc Artificial Intelligence coursework at UWE Bristol
+- 📚 Part-time MSc Artificial Intelligence at UWE Bristol
+- 🎓 Registered for the 2026/27 academic year
 - 🤖 Machine learning and practical AI applications
 - 🧠 Knowledge-based and hybrid systems
 - 📊 Data science and analytics projects
@@ -44,7 +45,7 @@ I combine my academic studies with professional experience in IT service support
 
 An independent research initiative exploring Green ICT, sustainable digital infrastructure, clean energy, green data centres, and sustainable digital transformation in Ethiopia.
 
-[![Live Website](https://img.shields.io/badge/Visit_Website-22C55E?style=for-the-badge&logo=google-chrome&logoColor=white)](https://green-digital-ethiopia.netlify.app/) [![GitHub Repository](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/B2-muhammed/green-digital-ethiopia)
+[![Live Website](https://img.shields.io/badge/Visit_Website-22C55E?style=for-the-badge&logo=google-chrome&logoColor=white)](https://green-digital-ethiopia.netlify.app/) [![GitHub Repository](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Bilalabdulkadir/green-digital-ethiopia)
 
 ### 🎓 UWE MSc AI Community Platform
 
