@@ -38,26 +38,37 @@ My work combines practical IT operations with growing expertise in data analytic
 
 ## 🚀 Featured Projects
 
+> Projects below are independent and under active development unless stated otherwise.
+
 ### 1. BAIRA: Bilal AI Research Assistant
 *Independent AI research and engineering project*
 
-A hybrid AI framework combining machine learning with knowledge-based reasoning for explainable decision support.
+![Status](https://img.shields.io/badge/Status-In%20Progress-F59E0B?style=flat-square)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![JupyterLite](https://img.shields.io/badge/JupyterLite-F37626?style=flat-square&logo=jupyter&logoColor=white)
+
+A hybrid AI framework combining machine learning with knowledge-based reasoning for explainable decision support. The project is under active development.
 
 > **Research question:** Can combining machine learning predictions with explicit knowledge-based reasoning produce more reliable, explainable, and evidence-grounded decisions than either approach alone?
 
-- Hybrid AI architecture and reasoning
-- Evidence registry, provenance, and traceability
-- Uncertainty management and handling of contradictory or incomplete evidence
-- Baseline ML experiments, experiment registry, and metric validation
-- Browser-based JupyterLite research workspace
+**Progress**
+
+- [x] Python foundations and environment verification
+- [x] Baseline ML experiment (Logistic Regression on Iris, a demonstration dataset)
+- [x] Experiment registry and metric validation
+- [ ] Knowledge representation (rules and facts)
+- [ ] Evidence registry with provenance tracking
+- [ ] Traceable reasoning and uncertainty assessment
+- [ ] Hybrid ML and knowledge-based evaluation
 
 <div align="center">
-  <a href="https://github.com/B2-muhammed/baira-jupyterlite"><strong>JupyterLite Repository</strong></a>
+  <a href="https://github.com/B2-muhammed/B2-muhammed.github.io"><strong>Repository</strong></a>
   &nbsp;|&nbsp;
-  <a href="https://b2-muhammed.github.io/baira-jupyterlite/"><strong>Launch Research Workspace</strong></a>
+  <a href="https://b2-muhammed.github.io/"><strong>Launch Research Workspace</strong></a>
 </div>
 
-<sub>BAIRA is an independent research project alongside my MSc studies. It is not an official UWE Bristol project or an assessed coursework submission.</sub>
+<sub>BAIRA is an independent research project alongside my MSc studies, and its results so far are demonstrations, not research findings. It is not an official UWE Bristol project or an assessed coursework submission.</sub>
 
 ---
 
@@ -191,8 +202,11 @@ I use GitHub to document my learning, build practical projects, and collaborate 
 ## 📊 GitHub Overview
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=B2-muhammed&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Statistics" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=B2-muhammed&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages" />
+
+[![Followers](https://img.shields.io/github/followers/B2-muhammed?style=for-the-badge&logo=github&label=Followers&color=111827)](https://github.com/B2-muhammed?tab=followers)
+[![Repositories](https://img.shields.io/badge/Repositories-Explore-111827?style=for-the-badge&logo=github)](https://github.com/B2-muhammed?tab=repositories)
+[![Open Source](https://img.shields.io/badge/Open%20Source-git--l10n-2496ED?style=for-the-badge&logo=git&logoColor=white)](https://github.com/git-l10n)
+
 </div>
 
 ---
