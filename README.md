@@ -1,296 +1,164 @@
-
 <div align="center">
 
-# Bilal Abdulkadir Muhammed 👋
+# Bilal Abdulkadir Muhammed
 
-### IT Support Specialist | Data Analyst | AI Researcher
+### IT Support Specialist · Data Analyst · AI Researcher
 
-**Building reliable digital systems, exploring intelligent technologies, and supporting sustainable digital transformation.**
+*Building reliable digital systems, exploring intelligent technologies, and supporting sustainable digital transformation.*
 
 <p>
-  <a href="https://linkedin.com/in/bilalabdulkadir">LinkedIn</a> ·
-  <a href="https://orcid.org/0009-0007-8605-6281">ORCID</a> ·
-  <a href="https://bilaldigital.link">Portfolio</a> ·
-  <a href="https://github.com/B2-muhammed">GitHub</a>
+  <a href="https://linkedin.com/in/bilalabdulkadir"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://orcid.org/0009-0007-8605-6281"><img src="https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" alt="ORCID" /></a>
+  <a href="https://bilaldigital.link"><img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="mailto:Bilal2.muhammed@live.uwe.ac.uk"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
-<p>
-  🌍 Ethiopia &nbsp;|&nbsp;
-  🎓 MSc Artificial Intelligence — UWE Bristol &nbsp;|&nbsp;
-  💻 Open Source & Independent Research
-</p>
+🌍 Ethiopia &nbsp;|&nbsp; 🎓 MSc Artificial Intelligence, UWE Bristol &nbsp;|&nbsp; 💻 Open Source & Independent Research
 
 </div>
 
 ---
 
-<div align="center">
-  <h2>👨‍💻 Professional Profile</h2>
-</div>
+## 👨‍💻 About Me
 
-I am an IT Support Specialist, Data Analyst, and Artificial Intelligence researcher with over six years of professional experience in IT service support, technical troubleshooting, database administration, and digital services.
+I am an IT Support Specialist, Data Analyst, and AI researcher with over six years of experience in IT service support, technical troubleshooting, database administration, and digital services. I am studying part-time for an **MSc in Artificial Intelligence at the University of the West of England (UWE Bristol), 2026–2028**.
 
-I am pursuing a part-time **MSc in Artificial Intelligence at the University of the West of England (UWE Bristol), 2026–2028**.
+My work combines practical IT operations with growing expertise in data analytics, machine learning, knowledge-based systems, and responsible AI. I am particularly interested in **reliable, explainable, and evidence-driven intelligent systems** that address practical challenges in developing economies.
 
-My professional background combines practical IT operations and technical support with growing expertise in data analytics, machine learning, knowledge-based systems, and responsible AI.
+**Focus areas**
 
-I am particularly interested in developing reliable, explainable, and evidence-driven intelligent systems that address practical challenges in developing economies.
-
-**My professional direction:**
-- IT service management and enterprise technical support.
-- Data analytics, statistical inference, and machine learning.
-- Knowledge-based systems and hybrid artificial intelligence.
-- Explainable AI, evidence provenance, and responsible AI.
-- Green ICT and sustainable digital infrastructure.
-- Open-source software development and research.
+- IT service management and enterprise technical support
+- Data analytics, statistical inference, and machine learning
+- Knowledge-based systems and hybrid AI
+- Explainable AI, evidence provenance, and responsible AI
+- Green ICT and sustainable digital infrastructure
+- Open-source development and reproducible research
 
 ---
 
-<div align="center">
-  <h2>🎓 Education</h2>
-</div>
+## 🚀 Featured Projects
 
-### MSc Artificial Intelligence
-**University of the West of England (UWE Bristol)**  
-2026–2028 | Part-time, Online
+### 1. BAIRA: Bilal AI Research Assistant
+*Independent AI research and engineering project*
 
-Academic interests:
-- Machine Learning
-- Knowledge-Based and Hybrid Intelligent Systems
-- Statistical Inference
-- Explainable and Responsible AI
-- Data Science and Intelligent Decision Support
+A hybrid AI framework combining machine learning with knowledge-based reasoning for explainable decision support.
 
-### Bachelor of Science in Information Technology
-**Jimma University, Ethiopia**  
-2014–2019
+> **Research question:** Can combining machine learning predictions with explicit knowledge-based reasoning produce more reliable, explainable, and evidence-grounded decisions than either approach alone?
 
----
+- Hybrid AI architecture and reasoning
+- Evidence registry, provenance, and traceability
+- Uncertainty management and handling of contradictory or incomplete evidence
+- Baseline ML experiments, experiment registry, and metric validation
+- Browser-based JupyterLite research workspace
 
 <div align="center">
-  <h2>💼 Professional Experience</h2>
-</div>
-
-### IT Service Support Officer
-**Star Development Association** | May 2022–Present
-
-- Provide first-line and second-line IT support.
-- Troubleshoot hardware, software, network, and user-access issues.
-- Support digital services and organisational IT operations.
-- Assist more than 50 users with technical support and troubleshooting.
-- Contribute to reliable IT service delivery and system availability.
-
-### Database Registration and Documentation
-**Dera City Administration** | November 2020–September 2022
-
-- Supported database registration and documentation activities.
-- Assisted with data entry, record management, and information organisation.
-- Contributed to reducing duplicate records through improved registration practices.
-
-### Independent IT and Data Consultant
-**Independent** | October 2025–Present
-
-- Develop practical IT and data-related solutions.
-- Explore data management, analytics, and digital transformation.
-- Build technical skills through independent projects and research.
-
-### Data Analyst Associate Intern
-**Excelerate** | July 2026–Present
-
-- Develop practical data analytics experience.
-- Strengthen analytical and data interpretation skills.
-- Apply data-driven approaches to problem-solving.
-
----
-
-<div align="center">
-  <h2>🚀 Featured Projects</h2>
-</div>
-
-## 1. BAIRA — Bilal AI Research Assistant
-
-**Independent AI research and engineering project**
-
-BAIRA explores a hybrid artificial intelligence framework combining machine learning and knowledge-based reasoning for explainable decision support.
-
-**Research question:**
-
-Can combining machine learning predictions with explicit knowledge-based reasoning produce more reliable, explainable, and evidence-grounded decisions than either approach independently?
-
-**Research areas:**
-- Machine Learning and Knowledge-Based Systems.
-- Hybrid AI architecture and reasoning.
-- Evidence provenance and traceability.
-- Explainable AI and uncertainty management.
-- Contradictory and incomplete evidence handling.
-- Experimental evaluation and reproducibility.
-
-**Current development:**
-- Python foundations and knowledge representation.
-- Evidence registry and provenance validation.
-- Traceable reasoning and uncertainty assessment.
-- Initial machine learning baseline experiments.
-- Experiment registry and metric validation.
-- Browser-based JupyterLite research workspace.
-
-<div align="center">
-  <a href="https://github.com/B2-muhammed/baira-jupyterlite">
-    <strong>JupyterLite Repository</strong>
-  </a>
-  |
-  <a href="https://b2-muhammed.github.io/baira-jupyterlite/">
-    <strong>Launch Research Workspace</strong>
-  </a>
+  <a href="https://github.com/B2-muhammed/baira-jupyterlite"><strong>JupyterLite Repository</strong></a>
+  &nbsp;|&nbsp;
+  <a href="https://b2-muhammed.github.io/baira-jupyterlite/"><strong>Launch Research Workspace</strong></a>
 </div>
 
 <sub>BAIRA is an independent research project alongside my MSc studies. It is not an official UWE Bristol project or an assessed coursework submission.</sub>
 
 ---
 
-## 2. Green Digital Ethiopia
+### 2. Green Digital Ethiopia
+*Independent research on sustainable digital infrastructure and policy*
 
-**Independent Research | Sustainable Digital Infrastructure and Policy**
+Explores how digital technologies, environmental sustainability, climate resilience, and responsible AI intersect in Ethiopia.
 
-Green Digital Ethiopia explores the relationship between digital technologies, environmental sustainability, climate resilience, and responsible artificial intelligence in Ethiopia.
-
-**Research programmes:**
-- Green digital infrastructure.
-- AI and climate intelligence.
-- Circular digital economy.
-- Climate-smart agriculture and digital advisory.
-- Nature and geospatial analytics.
-- Climate governance and digital justice.
-
-**Research priorities:**
-- Sustainable data centres and digital infrastructure.
-- Renewable energy and digital transformation.
-- Responsible AI and environmental sustainability.
-- Climate intelligence and evidence-based policy.
-- Digital inclusion and environmental justice.
+| Programme | Focus |
+|---|---|
+| Green digital infrastructure | Sustainable data centres, renewable energy, digital transformation |
+| AI and climate intelligence | Responsible AI and evidence-based climate policy |
+| Circular digital economy | Resource-efficient digital systems |
+| Climate-smart agriculture | Digital advisory services |
+| Nature and geospatial analytics | Environmental data and mapping |
+| Climate governance and digital justice | Digital inclusion and environmental justice |
 
 <div align="center">
-  <a href="https://green-digital-ethiopia.netlify.app/">
-    <strong>Explore Research Website</strong>
-  </a>
-  |
-  <a href="https://github.com/B2-muhammed/green-digital-ethiopia">
-    <strong>GitHub Repository</strong>
-  </a>
+  <a href="https://green-digital-ethiopia.netlify.app/"><strong>Explore Research Website</strong></a>
+  &nbsp;|&nbsp;
+  <a href="https://github.com/B2-muhammed/green-digital-ethiopia"><strong>GitHub Repository</strong></a>
 </div>
 
 <sub>Independent research initiative. Not a government publication or institutional endorsement.</sub>
 
 ---
 
-## 3. UWE MSc AI Community Platform
+### 3. UWE MSc AI Community Platform
+*Independent software development project*
 
-**Independent Software Development Project**
+A community-oriented platform exploring digital collaboration and technical learning for AI students.
 
-A community-oriented software development project exploring digital collaboration and technical learning for artificial intelligence students.
+<p>
+  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square&logo=sqlalchemy&logoColor=white" alt="SQLAlchemy" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+</p>
 
-**Technology stack:**
-- Frontend: Next.js and TypeScript.
-- Backend: Python and FastAPI.
-- Database: PostgreSQL.
-- Data access: SQLAlchemy.
-- Development environment: Docker.
-
-The project is developed independently and is not an official UWE Bristol platform.
-
----
-
-## 4. Python and Data Analytics Learning
-
-Practical development and experimentation through Python, R, SQL, Jupyter notebooks, and data analysis tools.
-
-Areas of exploration:
-- Python programming and data structures.
-- Data cleaning and exploratory data analysis.
-- Statistical analysis and inference.
-- Machine learning fundamentals.
-- Reproducible analytical workflows.
-- Interactive data applications.
+<sub>Developed independently. Not an official UWE Bristol platform.</sub>
 
 ---
 
-<div align="center">
-  <h2>🛠️ Technical Skills and Tools</h2>
-</div>
-
-### IT Support and Infrastructure
-
-- IT Service Management (ITSM)
-- Technical troubleshooting
-- Hardware and software support
-- Networking fundamentals
-- Database administration
-- Microsoft 365 and digital services
-- IT documentation and user support
-
-### Programming and Data
-
-- Python
-- R
-- SQL
-- JavaScript
-- TypeScript
-- PostgreSQL
-- Pandas and NumPy
-- Jupyter Notebook
-
-### Artificial Intelligence and Analytics
-
-- Machine Learning
-- Knowledge-Based Systems
-- Hybrid AI
-- Explainable AI
-- Statistical Inference
-- Data Analytics
-- Power BI
-- RStudio and Posit
-
-### Software Development and Tools
-
-- React
-- Next.js
-- FastAPI
-- Node.js
-- MongoDB
-- Docker
-- Git and GitHub
-- GitHub Actions
-- JupyterLite
-
-<sub>Skills represent a combination of professional experience, academic study, project development, and ongoing learning.</sub>
+### 4. Python and Data Analytics Learning
+Hands-on practice with Python, R, SQL, and Jupyter: data cleaning, exploratory analysis, statistical inference, machine learning fundamentals, reproducible workflows, and interactive data applications.
 
 ---
 
-<div align="center">
-  <h2>📜 Certifications and Professional Development</h2>
-</div>
+## 💼 Experience
 
-- OPSWAT Introduction to Critical Infrastructure Protection (ICIP).
-- OPSWAT Certified File Analysis (OCFA).
-- AWS AI Practitioner Challenge — Udacity.
-- Microsoft Learn — Introduction to AI Concepts.
-- Posit — Introduction to Shiny (R Focus).
-- Posit — What is Posit Workbench?
+| Role | Organisation | Period |
+|---|---|---|
+| Data Analyst Associate Intern | Excelerate | Jul 2026 – Present |
+| Independent IT and Data Consultant | Independent | Oct 2025 – Present |
+| IT Service Support Officer | Star Development Association | May 2022 – Present |
+| Database Registration and Documentation | Dera City Administration | Nov 2020 – Sep 2022 |
 
-### Additional Learning
+**IT Service Support Officer:** first- and second-line support for 50+ users; troubleshooting hardware, software, network, and access issues; supporting reliable IT service delivery.
 
-- Data analytics and business intelligence.
-- Microsoft Power BI learning pathways.
-- GitHub Skills — Introduction to GitHub.
-- Open-source contribution and collaborative development.
-- Excelerate Data Analyst Associate Internship.
+**Database Registration and Documentation:** data entry, record management, and improved registration practices that helped reduce duplicate records.
 
 ---
 
-<div align="center">
-  <h2>🔬 Research Interests</h2>
-</div>
+## 🎓 Education
 
-| Research Area | Focus |
+- **MSc Artificial Intelligence**, University of the West of England (UWE Bristol), 2026–2028 (part-time, online)
+- **BSc Information Technology**, Jimma University, Ethiopia, 2014–2019
+
+---
+
+## 🛠️ Technical Skills
+
+| Area | Tools and Technologies |
+|---|---|
+| **Languages** | Python · R · SQL · JavaScript · TypeScript |
+| **Data and Analytics** | pandas · NumPy · Jupyter · Power BI · RStudio and Posit · Statistical Inference |
+| **AI and ML** | Machine Learning · Knowledge-Based Systems · Hybrid AI · Explainable AI |
+| **Development** | React · Next.js · FastAPI · Node.js · Docker · Git · GitHub Actions · JupyterLite |
+| **Databases** | PostgreSQL · MongoDB |
+| **IT Support** | ITSM · Troubleshooting · Networking fundamentals · Database administration · Microsoft 365 · IT documentation |
+
+---
+
+## 📜 Certifications
+
+- OPSWAT: Introduction to Critical Infrastructure Protection (ICIP)
+- OPSWAT: Certified File Analysis (OCFA)
+- AWS AI Practitioner Challenge (Udacity)
+- Microsoft Learn: Introduction to AI Concepts
+- Posit: Introduction to Shiny (R Focus)
+- Posit: What is Posit Workbench?
+- GitHub Skills: Introduction to GitHub
+- Excelerate Data Analyst Associate Internship
+
+---
+
+## 🔬 Research Interests
+
+| Area | Focus |
 |---|---|
 | Hybrid AI | Combining machine learning and symbolic reasoning |
 | Explainable AI | Transparent and interpretable decisions |
@@ -302,70 +170,49 @@ Areas of exploration:
 
 ---
 
+## 🌱 Open Source and Learning
+
+I use GitHub to document my learning, build practical projects, and collaborate with open-source communities, including engagement with the [git-l10n](https://github.com/git-l10n) projects.
+
+---
+
+## 🎯 Goals
+
+- Advance expertise in AI and machine learning
+- Develop and evaluate explainable hybrid AI systems
+- Strengthen data science and statistical analysis skills
+- Build reliable, well-documented software
+- Grow my research portfolio and publications
+- Pursue international and remote opportunities in IT, AI, and data analytics
+- Advance research into sustainable digital transformation in Ethiopia
+
+---
+
+## 📊 GitHub Overview
+
 <div align="center">
-  <h2>🌱 Open Source and Continuous Learning</h2>
+  <img src="https://github-readme-stats.vercel.app/api?username=B2-muhammed&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Statistics" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=B2-muhammed&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages" />
 </div>
-
-I use GitHub to document my learning, develop practical projects, collaborate on software, and contribute to open-source communities.
-
-Current activities:
-- Developing independent AI research projects.
-- Building Python and data analytics notebooks.
-- Exploring open-source software.
-- Practising Git and GitHub workflows.
-- Improving software engineering and research reproducibility.
 
 ---
 
 <div align="center">
-  <h2>📊 GitHub Overview</h2>
-</div>
 
-<div align="center">
+## 🤝 Let's Connect
 
-<img src="https://github-readme-stats.vercel.app/api?username=B2-muhammed&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Statistics" />
+I'm keen to connect with fellow **UWE MSc AI students**, researchers, and open-source contributors.
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=B2-muhammed&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages" />
+<p>
+  <a href="https://linkedin.com/in/bilalabdulkadir">LinkedIn</a> ·
+  <a href="https://github.com/B2-muhammed">GitHub</a> ·
+  <a href="https://orcid.org/0009-0007-8605-6281">ORCID</a> ·
+  <a href="https://bilaldigital.link">Portfolio</a> ·
+  <a href="mailto:Bilal2.muhammed@live.uwe.ac.uk">Email</a>
+</p>
 
-</div>
+**Technology. Data. Artificial Intelligence. Sustainability.**
 
----
-
-<div align="center">
-  <h2>🎯 Professional Development Goals</h2>
-</div>
-
-- Advance my expertise in artificial intelligence and machine learning.
-- Develop and evaluate explainable hybrid AI systems.
-- Strengthen data science and statistical analysis capabilities.
-- Build reliable, practical, and well-documented software.
-- Contribute to open-source projects.
-- Expand my research portfolio and academic publications.
-- Explore international and remote opportunities in IT, AI, and data analytics.
-- Advance research into sustainable digital transformation in Ethiopia.
-
----
-
-<div align="center">
-  <h2>📬 Connect With Me</h2>
-
-  <p>
-    <a href="https://linkedin.com/in/bilalabdulkadir">LinkedIn</a> ·
-    <a href="https://github.com/B2-muhammed">GitHub</a> ·
-    <a href="https://orcid.org/0009-0007-8605-6281">ORCID</a> ·
-    <a href="https://bilaldigital.link">Portfolio Website</a>
-  </p>
-
-  <p>
-    <a href="mailto:Bilal2.muhammed@live.uwe.ac.uk">
-      Email: Bilal2.muhammed@live.uwe.ac.uk
-    </a>
-  </p>
-
-  <br />
-
-  <strong>Technology. Data. Artificial Intelligence. Sustainability.</strong>
-
-  <p><em>Learning continuously. Building responsibly. Researching for impact.</em></p>
+*Learning continuously. Building responsibly. Researching for impact.*
 
 </div>
